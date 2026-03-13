@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Chat</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="header">
+    <h2>Transcript Chat</h2>
+    <span id="status-indicator" class="status-dot"></span>
+  </div>
+
+  <div class="chat-container" id="chat-container">
+    <div class="message bot">
+      Hi! Open a YouTube video and ask me a question to start analyzing the transcript.
+    </div>
+  </div>
+
+  <div class="input-container">
+    <input type="text" id="user-input" placeholder="Ask about this video..." autocomplete="off">
+    <button id="send-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+    </button>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
